@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+
+    display: flex;
+    flex-direction: column;
+}
+
+header .Hidroponia{ 
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 100px;
+
+}
+
+header .Imagens{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+}
+
+main .Aplicações{
+    padding: 25px;
+    font-size: 30px;
+}
+
+main .O_que_é{
+    padding: 25px;
+    font-size: 30px;
+    
+}
+
+main .Vantagens{
+    padding: 25px;
+    font-size: 30px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+}
+
+footer .Texto_1{
+    max-width: 400px;
+}
+
+footer .Texto_2{
+    max-width: 400px;
+}
+
+footer .Texto_3{
+    max-width: 400px;
+}
